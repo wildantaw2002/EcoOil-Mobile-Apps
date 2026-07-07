@@ -135,4 +135,4 @@ TA/ (Root Folder)
 ---
 
 ## 📝 Lisensi
-Proyek ini dibuat untuk keperluan Tugas Akhir (TA) / Capstone Project.
+Proyek ini dibuat untuk keperluan Tugas Akhir (TA) dan juga Berkah Minyak Jelantah.
